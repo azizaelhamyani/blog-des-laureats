@@ -37,7 +37,7 @@ style: |
 ---
 
 <!-- _class: lead -->
-![Logo OFPPT](../images/ofppt-logo.png) ![Logo SoliCode](../images/solicode-logo.png)
+![Logo OFPPT](../../../../images/ofppt-logo.png) ![Logo SoliCode](../../../../images/solicode-logo.png)
 
 # Vision Produit & User Stories
 

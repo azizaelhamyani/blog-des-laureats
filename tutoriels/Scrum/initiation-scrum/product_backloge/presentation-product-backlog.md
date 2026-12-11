@@ -6,7 +6,7 @@ paginate: true
 ---
 
 <!-- _class: lead -->
-![Logo OFPPT](../images/ofppt-logo.png) ![Logo SoliCode](../images/solicode-logo.png)
+![Logo OFPPT](../../../../images/ofppt-logo.png) ![Logo SoliCode](../../../../images/solicode-logo.png)
 # Créer, estimer et ordonner le Product Backlog
 
 ### Projet technique : Application de gestion des cours

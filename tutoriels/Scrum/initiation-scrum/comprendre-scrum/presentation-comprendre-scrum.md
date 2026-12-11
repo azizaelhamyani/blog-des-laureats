@@ -6,7 +6,7 @@ paginate: true
 ---
 
 <!-- _class: lead -->
-![Logo OFPPT](../images/ofppt-logo.png) ![Logo SoliCode](../images/solicode-logo.png)
+![Logo OFPPT](../../../../images/ofppt-logo.png) ![Logo SoliCode](../../../../images/solicode-logo.png)
 # Comprendre Agile et Scrum
 
 ### Application à une application de gestion de cours
